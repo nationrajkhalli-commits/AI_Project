@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+app:
+  data-file: data/ecommerce.db
+
+gemini:
+  api-key: ${GEMINI_API_KEY:}
+  model: ${GEMINI_MODEL:gemini-3.5-flash-lite}
